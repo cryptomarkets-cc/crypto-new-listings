@@ -1,17 +1,18 @@
 # New crypto listings tracker
 
-Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 25, 2026, 07:34 UTC.
+Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 25, 2026, 13:30 UTC.
 
-**Newest spot listings:** NOT (Bithumb, Dec 24, 2026); DIA (MEXC, Dec 23, 2026); DGAI (Bithumb, Dec 23, 2026); DIA, GEN, DNA (Upbit, Dec 23, 2026); NEA (KuCoin, Dec 23, 2026); NEA (BingX, Dec 23, 2026).
+**Newest spot listings:** GEN (MEXC, Dec 25, 2026); NOT (Bithumb, Dec 24, 2026); DIA (MEXC, Dec 23, 2026); DGAI (Bithumb, Dec 23, 2026); DIA, GEN, DNA (Upbit, Dec 23, 2026); NEA (KuCoin, Dec 23, 2026).
 
 **Want to know at once?** [Free alerts](https://cryptomarkets.cc/alerts) by e-mail or in the browser, no account needed; or [listing-alerts](https://github.com/cryptomarkets-cc/listing-alerts), a free open-source tool that posts them to your own Telegram, Discord or Slack.
 
 **By month:** [December 2026](december-2026.md)
 
-## Listings of the last 7 days (17)
+## Listings of the last 7 days (18)
 
 | Announced | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
+| Dec 25, 2026, 07:34 UTC | MEXC | GEN | spot | [MEXC to List GenLayer (GEN) in Assessment Zone](https://www.mexc.com/announcements/article/mexc-to-list-genlayer-gen-in-assessment-zone-17827791540548) | [details](https://cryptomarkets.cc/listings/a/mexc-20261225-ea9238383d) |
 | Dec 24, 2026, 08:45 UTC | MEXC | SKYNET | futures | [First in Market: MEXC to List SKYNETUSDT Futures in Innovation Zone on Dec 24, 2026, 09:30 (UTC)](https://www.mexc.com/announcements/article/first-in-market-17827791540524) | [details](https://cryptomarkets.cc/listings/a/mexc-20261224-a1a8bea1b4) |
 | Dec 24, 2026, 02:00 UTC | XT.COM | RICZ | not stated | [XT Announcement on the Launching RICZ (Ricchezza Coin)](https://xtsupport.zendesk.com/hc/en-us/articles/65731684959769) | [details](https://cryptomarkets.cc/listings/a/xt-20261224-f0154db29c) |
 | Dec 24, 2026, 01:37 UTC | Bithumb | NOT | spot | [KRW Market Listing: NOT](https://feed.bithumb.com/notice/1656391) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261224-a64c86bfef) |

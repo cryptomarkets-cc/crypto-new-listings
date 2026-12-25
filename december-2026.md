@@ -1,9 +1,10 @@
 # New crypto listings in December 2026
 
-As of Dec 25, 2026, 07:34 UTC, 85 listing notices of December 2026 from 14 exchanges are here, newest first. By exchange: MEXC 18, Upbit 10, Bithumb 9, KuCoin 9, BingX 9, Bybit 6, Gate 5, OKX 4, WOO X 4, XT.COM 3, Kraken 3, Bitget 2.
+As of Dec 25, 2026, 13:30 UTC, 86 listing notices of December 2026 from 14 exchanges are here, newest first. By exchange: MEXC 19, Upbit 10, Bithumb 9, KuCoin 9, BingX 9, Bybit 6, Gate 5, OKX 4, WOO X 4, XT.COM 3, Kraken 3, Bitget 2.
 
 | Announced | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
+| Dec 25, 2026, 07:34 UTC | MEXC | GEN | spot | [MEXC to List GenLayer (GEN) in Assessment Zone](https://www.mexc.com/announcements/article/mexc-to-list-genlayer-gen-in-assessment-zone-17827791540548) | [details](https://cryptomarkets.cc/listings/a/mexc-20261225-ea9238383d) |
 | Dec 24, 2026, 08:45 UTC | MEXC | SKYNET | futures | [First in Market: MEXC to List SKYNETUSDT Futures in Innovation Zone on Dec 24, 2026, 09:30 (UTC)](https://www.mexc.com/announcements/article/first-in-market-17827791540524) | [details](https://cryptomarkets.cc/listings/a/mexc-20261224-a1a8bea1b4) |
 | Dec 24, 2026, 02:00 UTC | XT.COM | RICZ | not stated | [XT Announcement on the Launching RICZ (Ricchezza Coin)](https://xtsupport.zendesk.com/hc/en-us/articles/65731684959769) | [details](https://cryptomarkets.cc/listings/a/xt-20261224-f0154db29c) |
 | Dec 24, 2026, 01:37 UTC | Bithumb | NOT | spot | [KRW Market Listing: NOT](https://feed.bithumb.com/notice/1656391) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261224-a64c86bfef) |
