@@ -126,6 +126,9 @@ def main() -> None:
     months = [m for m in sorted(by, reverse=True) if f"{m}-01" >= first]
     for m in months:
         (HERE / f"{slug(m)}.md").write_text(month_page(m, by[m], now), encoding="utf-8")
+    for f in HERE.glob("*-20[0-9][0-9].md"):  # a month page the data no longer makes
+        if f.stem not in {slug(m) for m in months}:
+            f.unlink()
     (HERE / "README.md").write_text(readme(crypto(rows), now, months), encoding="utf-8")
     print(len(rows), "notices,", len(months), "months")
 
