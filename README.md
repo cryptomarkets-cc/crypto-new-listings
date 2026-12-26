@@ -1,6 +1,6 @@
 # New crypto listings tracker
 
-Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 25, 2026, 19:22 UTC.
+Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 26, 2026, 01:38 UTC.
 
 **Newest spot listings:** GEN (MEXC, Dec 25, 2026); NOT (Bithumb, Dec 24, 2026); DIA (MEXC, Dec 23, 2026); DGAI (Bithumb, Dec 23, 2026); DIA, GEN, DNA (Upbit, Dec 23, 2026); NEA (KuCoin, Dec 23, 2026).
 
@@ -8,7 +8,7 @@ Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Byb
 
 **By month:** [December 2026](december-2026.md)
 
-## Listings of the last 7 days (19)
+## Listings of the last 7 days (25)
 
 | Announced | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
@@ -28,6 +28,12 @@ Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Byb
 | Dec 22, 2026, 08:29 UTC | Gate | STAR | spot | [Gate to List Starpower (STAR) for Spot Trading , Convert Trading and Launch CandyDrop](https://www.gate.com/announcements/article/103432) | [details](https://cryptomarkets.cc/listings/a/gate-20261222-c8a35c9fc6) |
 | Dec 22, 2026, 07:10 UTC | Gate | CLO | spot | [Gate to List Clovis Network (CLO) for Spot Trading , Convert Trading and Launch CandyDrop](https://www.gate.com/announcements/article/103429) | [details](https://cryptomarkets.cc/listings/a/gate-20261222-4ab756238a) |
 | Dec 22, 2026, 00:00 UTC | Kraken | WTIC | spot | [WTIC is available for trading!](https://blog.kraken.com/product/asset-listings/wtic-is-available-for-trading) | [details](https://cryptomarkets.cc/listings/a/kraken-20261222-9f3d77d081) |
+| Dec 21, 2026, 06:58 UTC | Bitget | PUMP | futures | [PUMPUSDC now launched for futures trading and trading bots](https://www.bitget.com/support/articles/12560603903879) | [details](https://cryptomarkets.cc/listings/a/bitget-20261221-e9791e62e1) |
+| Dec 21, 2026, 06:58 UTC | Bitget | ALGO | futures | [ALGOUSDC now launched for futures trading and trading bots](https://www.bitget.com/support/articles/12560603903878) | [details](https://cryptomarkets.cc/listings/a/bitget-20261221-6dbe22143a) |
+| Dec 21, 2026, 06:58 UTC | Bitget | TAO | futures | [TAOUSDC now launched for futures trading and trading bots](https://www.bitget.com/support/articles/12560603903877) | [details](https://cryptomarkets.cc/listings/a/bitget-20261221-40fd343b9c) |
+| Dec 21, 2026, 06:58 UTC | Bitget | INJ | futures | [INJUSDC now launched for futures trading and trading bots](https://www.bitget.com/support/articles/12560603903876) | [details](https://cryptomarkets.cc/listings/a/bitget-20261221-8c5a2b284b) |
+| Dec 21, 2026, 06:58 UTC | Bitget | QNT | futures | [QNTUSDC now launched for futures trading and trading bots](https://www.bitget.com/support/articles/12560603903875) | [details](https://cryptomarkets.cc/listings/a/bitget-20261221-979af2239e) |
+| Dec 21, 2026, 06:58 UTC | Bitget | FET | futures | [FETUSDC now launched for futures trading and trading bots](https://www.bitget.com/support/articles/12560603903874) | [details](https://cryptomarkets.cc/listings/a/bitget-20261221-2be148d860) |
 | Dec 21, 2026, 06:53 UTC | BingX | CON | spot | [ConConAI (CON) Coin Gets Listed on BingX Spot](https://bingx.com/en-us/support/articles/18852358287887) | [details](https://cryptomarkets.cc/listings/a/bingx-20261221-efdf3ffbfa) |
 | Dec 21, 2026, 03:03 UTC | MEXC | QUADRA | futures | [First in Market: MEXC to List QUADRAUSDT Futures in Innovation Zone on Dec 21, 2026, 03:40 (UTC)](https://www.mexc.com/announcements/article/first-in-market-17827791540461) | [details](https://cryptomarkets.cc/listings/a/mexc-20261221-b6a400bae3) |
 | Dec 20, 2026, 04:12 UTC | XT.COM | EGM | not stated | [XT Announcement on the Launching EGM (IDENT.AI)](https://xtsupport.zendesk.com/hc/en-us/articles/65586904874777) | [details](https://cryptomarkets.cc/listings/a/xt-20261220-5789d85352) |
