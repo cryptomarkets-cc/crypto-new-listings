@@ -117,6 +117,7 @@ def readme(rows: list, now: str, months: list) -> str:
         "- `update.py` rebuilds everything from the free [CryptoMarkets API](https://cryptomarkets.cc/developers) (no key needed).", "",
         "## See also", "",
         "- [crypto-delistings](https://github.com/cryptomarkets-cc/crypto-delistings): which coins exchanges are removing, and when",
+        "- [crypto-alert-prompts](https://github.com/cryptomarkets-cc/crypto-alert-prompts): prompts that make ChatGPT, Claude or Gemini check the new listings every morning",
         "- [crypto-withdrawals-suspended](https://github.com/cryptomarkets-cc/crypto-withdrawals-suspended): coins whose deposits or withdrawals are closed right now",
         "- [tokenized-stocks-list](https://github.com/cryptomarkets-cc/tokenized-stocks-list): which exchange trades which stock token, under what ticker",
         "- [binance-launchpool-history](https://github.com/cryptomarkets-cc/binance-launchpool-history): every Launchpool, HODLer Airdrops, Megadrop and Launchpad project and its price since",
