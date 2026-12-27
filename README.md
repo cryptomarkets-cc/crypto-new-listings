@@ -1,6 +1,6 @@
 # New crypto listings tracker
 
-Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 27, 2026, 01:38 UTC.
+Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 27, 2026, 07:35 UTC.
 
 **Newest spot listings:** GEN (MEXC, Dec 25, 2026); NOT (Bithumb, Dec 24, 2026); DIA (MEXC, Dec 23, 2026); DGAI (Bithumb, Dec 23, 2026); DIA, GEN, DNA (Upbit, Dec 23, 2026); NEA (KuCoin, Dec 23, 2026).
 
@@ -10,11 +10,11 @@ Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Byb
 
 ## Upcoming listings: announced, not trading yet
 
-None with a date as of Dec 27, 2026, 01:38 UTC. Exchanges mostly announce a listing hours before it starts, some at the same minute.
+None with a date as of Dec 27, 2026, 07:35 UTC. Exchanges mostly announce a listing hours before it starts, some at the same minute.
 
 What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, and the widely traded coins each still lacks: [upcoming listings](https://cryptomarkets.cc/listings/upcoming).
 
-## Listings of the last 7 days (27)
+## Listings of the last 7 days (26)
 
 | Announced | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
@@ -44,7 +44,6 @@ What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, 
 | Dec 21, 2026, 06:58 UTC | Bitget | FET | futures | [FETUSDC now launched for futures trading and trading bots](https://www.bitget.com/support/articles/12560603903874) | [details](https://cryptomarkets.cc/listings/a/bitget-20261221-2be148d860) |
 | Dec 21, 2026, 06:53 UTC | BingX | CON | spot | [ConConAI (CON) Coin Gets Listed on BingX Spot](https://bingx.com/en-us/support/articles/18852358287887) | [details](https://cryptomarkets.cc/listings/a/bingx-20261221-efdf3ffbfa) |
 | Dec 21, 2026, 03:03 UTC | MEXC | QUADRA | futures | [First in Market: MEXC to List QUADRAUSDT Futures in Innovation Zone on Dec 21, 2026, 03:40 (UTC)](https://www.mexc.com/announcements/article/first-in-market-17827791540461) | [details](https://cryptomarkets.cc/listings/a/mexc-20261221-b6a400bae3) |
-| Dec 20, 2026, 04:12 UTC | XT.COM | EGM | not stated | [XT Announcement on the Launching EGM (IDENT.AI)](https://xtsupport.zendesk.com/hc/en-us/articles/65586904874777) | [details](https://cryptomarkets.cc/listings/a/xt-20261220-5789d85352) |
 
 ## Data
 
