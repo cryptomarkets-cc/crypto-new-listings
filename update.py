@@ -124,6 +124,7 @@ def readme(rows: list, now: str, months: list) -> str:
         "- [tokenized-stocks-list](https://github.com/cryptomarkets-cc/tokenized-stocks-list): which exchange trades which stock token, under what ticker",
         "- [binance-launchpool-history](https://github.com/cryptomarkets-cc/binance-launchpool-history): every Launchpool, HODLer Airdrops, Megadrop and Launchpad project and its price since",
         "- [price-after-listing](https://github.com/cryptomarkets-cc/price-after-listing): what the price did after 832 listings and delistings",
+        "- [crypto-listings-delistings-2026](https://github.com/cryptomarkets-cc/crypto-listings-delistings-2026): the year in numbers, with every notice of 2026 as CSV",
         f"- [New listings live]({SITE}/listings), with prices around each notice, in nine languages", "",
         f"{CREDIT}. The data is free to use with that visible link; the code is MIT. Not financial advice.", ""])
 
