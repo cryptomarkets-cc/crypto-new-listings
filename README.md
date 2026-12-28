@@ -1,6 +1,6 @@
 # New crypto listings tracker
 
-Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 28, 2026, 01:49 UTC.
+Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 28, 2026, 07:59 UTC.
 
 **Newest spot listings:** GEN (MEXC, Dec 25, 2026); NOT (Bithumb, Dec 24, 2026); DIA (MEXC, Dec 23, 2026); DGAI (Bithumb, Dec 23, 2026); DIA, GEN, DNA (Upbit, Dec 23, 2026); NEA (KuCoin, Dec 23, 2026).
 
@@ -10,11 +10,11 @@ Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Byb
 
 ## Upcoming listings: announced, not trading yet
 
-None with a date as of Dec 28, 2026, 01:49 UTC. Exchanges mostly announce a listing hours before it starts, some at the same minute.
+None with a date as of Dec 28, 2026, 07:59 UTC. Exchanges mostly announce a listing hours before it starts, some at the same minute.
 
 What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, and the widely traded coins each still lacks: [upcoming listings](https://cryptomarkets.cc/listings/upcoming).
 
-## Listings of the last 7 days (26)
+## Listings of the last 7 days (18)
 
 | Announced | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
@@ -36,14 +36,6 @@ What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, 
 | Dec 22, 2026, 08:29 UTC | Gate | STAR | spot | [Gate to List Starpower (STAR) for Spot Trading , Convert Trading and Launch CandyDrop](https://www.gate.com/announcements/article/103432) | [details](https://cryptomarkets.cc/listings/a/gate-20261222-c8a35c9fc6) |
 | Dec 22, 2026, 07:10 UTC | Gate | CLO | spot | [Gate to List Clovis Network (CLO) for Spot Trading , Convert Trading and Launch CandyDrop](https://www.gate.com/announcements/article/103429) | [details](https://cryptomarkets.cc/listings/a/gate-20261222-4ab756238a) |
 | Dec 22, 2026, 00:00 UTC | Kraken | WTIC | spot | [WTIC is available for trading!](https://blog.kraken.com/product/asset-listings/wtic-is-available-for-trading) | [details](https://cryptomarkets.cc/listings/a/kraken-20261222-9f3d77d081) |
-| Dec 21, 2026, 06:58 UTC | Bitget | PUMP | futures | [PUMPUSDC now launched for futures trading and trading bots](https://www.bitget.com/support/articles/12560603903879) | [details](https://cryptomarkets.cc/listings/a/bitget-20261221-e9791e62e1) |
-| Dec 21, 2026, 06:58 UTC | Bitget | ALGO | futures | [ALGOUSDC now launched for futures trading and trading bots](https://www.bitget.com/support/articles/12560603903878) | [details](https://cryptomarkets.cc/listings/a/bitget-20261221-6dbe22143a) |
-| Dec 21, 2026, 06:58 UTC | Bitget | TAO | futures | [TAOUSDC now launched for futures trading and trading bots](https://www.bitget.com/support/articles/12560603903877) | [details](https://cryptomarkets.cc/listings/a/bitget-20261221-40fd343b9c) |
-| Dec 21, 2026, 06:58 UTC | Bitget | INJ | futures | [INJUSDC now launched for futures trading and trading bots](https://www.bitget.com/support/articles/12560603903876) | [details](https://cryptomarkets.cc/listings/a/bitget-20261221-8c5a2b284b) |
-| Dec 21, 2026, 06:58 UTC | Bitget | QNT | futures | [QNTUSDC now launched for futures trading and trading bots](https://www.bitget.com/support/articles/12560603903875) | [details](https://cryptomarkets.cc/listings/a/bitget-20261221-979af2239e) |
-| Dec 21, 2026, 06:58 UTC | Bitget | FET | futures | [FETUSDC now launched for futures trading and trading bots](https://www.bitget.com/support/articles/12560603903874) | [details](https://cryptomarkets.cc/listings/a/bitget-20261221-2be148d860) |
-| Dec 21, 2026, 06:53 UTC | BingX | CON | spot | [ConConAI (CON) Coin Gets Listed on BingX Spot](https://bingx.com/en-us/support/articles/18852358287887) | [details](https://cryptomarkets.cc/listings/a/bingx-20261221-efdf3ffbfa) |
-| Dec 21, 2026, 03:03 UTC | MEXC | QUADRA | futures | [First in Market: MEXC to List QUADRAUSDT Futures in Innovation Zone on Dec 21, 2026, 03:40 (UTC)](https://www.mexc.com/announcements/article/first-in-market-17827791540461) | [details](https://cryptomarkets.cc/listings/a/mexc-20261221-b6a400bae3) |
 
 ## Data
 
@@ -56,11 +48,14 @@ What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, 
 ## See also
 
 - [crypto-delistings](https://github.com/cryptomarkets-cc/crypto-delistings): which coins exchanges are removing, and when
+- [exchange-delisting-warnings](https://github.com/cryptomarkets-cc/exchange-delisting-warnings): coins under a delisting warning now on Binance, Upbit, Bithumb, GOPAX and MEXC
+- [korea-blocked-crypto-exchanges](https://github.com/cryptomarkets-cc/korea-blocked-crypto-exchanges): platforms Upbit and Bithumb may not deal with, and the exchanges they transfer to
 - [crypto-alert-prompts](https://github.com/cryptomarkets-cc/crypto-alert-prompts): prompts that make ChatGPT, Claude or Gemini check the new listings every morning
 - [crypto-withdrawals-suspended](https://github.com/cryptomarkets-cc/crypto-withdrawals-suspended): coins whose deposits or withdrawals are closed right now
 - [tokenized-stocks-list](https://github.com/cryptomarkets-cc/tokenized-stocks-list): which exchange trades which stock token, under what ticker
 - [binance-launchpool-history](https://github.com/cryptomarkets-cc/binance-launchpool-history): every Launchpool, HODLer Airdrops, Megadrop and Launchpad project and its price since
 - [price-after-listing](https://github.com/cryptomarkets-cc/price-after-listing): what the price did after 832 listings and delistings
+- [crypto-listings-delistings-2026](https://github.com/cryptomarkets-cc/crypto-listings-delistings-2026): the year in numbers, with every notice of 2026 as CSV
 - [New listings live](https://cryptomarkets.cc/listings), with prices around each notice, in nine languages
 
 Data: [CryptoMarkets](https://cryptomarkets.cc). The data is free to use with that visible link; the code is MIT. Not financial advice.
