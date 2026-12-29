@@ -1,6 +1,6 @@
 # New crypto listings tracker
 
-Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 29, 2026, 07:52 UTC.
+Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 29, 2026, 13:40 UTC.
 
 **Newest spot listings:** ICNT (MEXC, Dec 29, 2026); DIA (Bithumb, Dec 29, 2026); ICNT (Upbit, Dec 29, 2026); MAGMA, FRAX (Upbit, Dec 29, 2026); GEN (MEXC, Dec 25, 2026); NOT (Bithumb, Dec 24, 2026).
 
@@ -16,7 +16,7 @@ Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Byb
 
 What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, and the widely traded coins each still lacks: [upcoming listings](https://cryptomarkets.cc/listings/upcoming).
 
-## Listings of the last 7 days (20)
+## Listings of the last 7 days (17)
 
 | Announced | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
@@ -37,9 +37,6 @@ What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, 
 | Dec 23, 2026, 05:15 UTC | MEXC | SOLC | futures | [First in Market: MEXC to List SOLCUSDT Futures in Innovation Zone on Dec 23, 2026, 06:00 (UTC)](https://www.mexc.com/announcements/article/first-in-market-17827791540493) | [details](https://cryptomarkets.cc/listings/a/mexc-20261223-540e97923d) |
 | Dec 23, 2026, 03:55 UTC | KuCoin | NEA | spot | [World Premiere: NewEra (NEA) Listed on KuCoin](https://www.kucoin.com/announcement/en-world-premiere-newera-nea-listed-on-kucoin?lang=en_US) | [details](https://cryptomarkets.cc/listings/a/kucoin-20261223-8f164aa39a) |
 | Dec 23, 2026, 02:36 UTC | BingX | NEA | spot | [NewEra (NEA) Coin Gets Listed on BingX Spot](https://bingx.com/en-us/support/articles/18876328243471) | [details](https://cryptomarkets.cc/listings/a/bingx-20261223-d7819da6bf) |
-| Dec 22, 2026, 12:08 UTC | Bitget | STRATO | spot | [\[Initial listing\] Bitget to list STRATO (STRATO) in the RWA zone](https://www.bitget.com/support/articles/12560603903960) | [details](https://cryptomarkets.cc/listings/a/bitget-20261222-4a01fd7484) |
-| Dec 22, 2026, 11:38 UTC | Gate | STRATO | spot | [Initial Listing: Gate to List for Strato (STRATO) Spot and Convert Trading](https://www.gate.com/announcements/article/103437) | [details](https://cryptomarkets.cc/listings/a/gate-20261222-243d6c0355) |
-| Dec 22, 2026, 08:29 UTC | Gate | STAR | spot | [Gate to List Starpower (STAR) for Spot Trading , Convert Trading and Launch CandyDrop](https://www.gate.com/announcements/article/103432) | [details](https://cryptomarkets.cc/listings/a/gate-20261222-c8a35c9fc6) |
 
 ## Data
 
