@@ -1,6 +1,6 @@
 # New crypto listings tracker
 
-Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 28, 2026, 19:27 UTC.
+Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 29, 2026, 02:50 UTC.
 
 **Newest spot listings:** GEN (MEXC, Dec 25, 2026); NOT (Bithumb, Dec 24, 2026); DIA (MEXC, Dec 23, 2026); DGAI (Bithumb, Dec 23, 2026); DIA, GEN, DNA (Upbit, Dec 23, 2026); NEA (KuCoin, Dec 23, 2026).
 
@@ -16,7 +16,7 @@ Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Byb
 
 What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, and the widely traded coins each still lacks: [upcoming listings](https://cryptomarkets.cc/listings/upcoming).
 
-## Listings of the last 7 days (18)
+## Listings of the last 7 days (17)
 
 | Announced | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
@@ -37,7 +37,6 @@ What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, 
 | Dec 22, 2026, 11:38 UTC | Gate | STRATO | spot | [Initial Listing: Gate to List for Strato (STRATO) Spot and Convert Trading](https://www.gate.com/announcements/article/103437) | [details](https://cryptomarkets.cc/listings/a/gate-20261222-243d6c0355) |
 | Dec 22, 2026, 08:29 UTC | Gate | STAR | spot | [Gate to List Starpower (STAR) for Spot Trading , Convert Trading and Launch CandyDrop](https://www.gate.com/announcements/article/103432) | [details](https://cryptomarkets.cc/listings/a/gate-20261222-c8a35c9fc6) |
 | Dec 22, 2026, 07:10 UTC | Gate | CLO | spot | [Gate to List Clovis Network (CLO) for Spot Trading , Convert Trading and Launch CandyDrop](https://www.gate.com/announcements/article/103429) | [details](https://cryptomarkets.cc/listings/a/gate-20261222-4ab756238a) |
-| Dec 22, 2026, 00:00 UTC | Kraken | WTIC | spot | [WTIC is available for trading!](https://blog.kraken.com/product/asset-listings/wtic-is-available-for-trading) | [details](https://cryptomarkets.cc/listings/a/kraken-20261222-9f3d77d081) |
 
 ## Data
 
