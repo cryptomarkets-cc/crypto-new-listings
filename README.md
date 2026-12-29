@@ -1,8 +1,8 @@
 # New crypto listings tracker
 
-Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 29, 2026, 02:50 UTC.
+Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 29, 2026, 07:52 UTC.
 
-**Newest spot listings:** GEN (MEXC, Dec 25, 2026); NOT (Bithumb, Dec 24, 2026); DIA (MEXC, Dec 23, 2026); DGAI (Bithumb, Dec 23, 2026); DIA, GEN, DNA (Upbit, Dec 23, 2026); NEA (KuCoin, Dec 23, 2026).
+**Newest spot listings:** ICNT (MEXC, Dec 29, 2026); DIA (Bithumb, Dec 29, 2026); ICNT (Upbit, Dec 29, 2026); MAGMA, FRAX (Upbit, Dec 29, 2026); GEN (MEXC, Dec 25, 2026); NOT (Bithumb, Dec 24, 2026).
 
 **Want to know at once?** [Free alerts](https://cryptomarkets.cc/alerts) by e-mail or in the browser, no account needed; or [listing-alerts](https://github.com/cryptomarkets-cc/listing-alerts), a free open-source tool that posts them to your own Telegram, Discord or Slack.
 
@@ -16,10 +16,14 @@ Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Byb
 
 What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, and the widely traded coins each still lacks: [upcoming listings](https://cryptomarkets.cc/listings/upcoming).
 
-## Listings of the last 7 days (17)
+## Listings of the last 7 days (20)
 
 | Announced | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
+| Dec 29, 2026, 06:44 UTC | MEXC | ICNT | spot | [MEXC to List Impossible Cloud Network Token (ICNT) in Assessment Zone](https://www.mexc.com/announcements/article/mexc-to-list-impossible-cloud-network-token-icnt-in-assessment-zone-17827791540599) | [details](https://cryptomarkets.cc/listings/a/mexc-20261229-0749458dd7) |
+| Dec 29, 2026, 05:30 UTC | Bithumb | DIA | spot | [KRW Market Listing: DIA](https://feed.bithumb.com/notice/1656484) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261229-dc5d2196a1) |
+| Dec 29, 2026, 04:52 UTC | Upbit | ICNT | spot | [Market Support for Impossible Cloud Network(ICNT) (KRW Market)](https://upbit.com/service_center/notice?id=6949) | [details](https://cryptomarkets.cc/listings/a/upbit-20261229-251f173e4f) |
+| Dec 29, 2026, 04:52 UTC | Upbit | MAGMA, FRAX | spot | [Market Support for Magma Finance(MAGMA), Frax(FRAX) (BTC, USDT Market)](https://upbit.com/service_center/notice?id=6948) | [details](https://cryptomarkets.cc/listings/a/upbit-20261229-83acf3e994) |
 | Dec 25, 2026, 07:34 UTC | MEXC | GEN | spot | [MEXC to List GenLayer (GEN) in Assessment Zone](https://www.mexc.com/announcements/article/mexc-to-list-genlayer-gen-in-assessment-zone-17827791540548) | [details](https://cryptomarkets.cc/listings/a/mexc-20261225-ea9238383d) |
 | Dec 25, 2026, 03:01 UTC | Bitrue | TORCH, ANUU | futures | [Bitrue Futures Will List 2 New USDT-Based Perpetual Futures Pairs](https://support.bitrue.com/hc/en-001/articles/65766559798425) | [details](https://cryptomarkets.cc/listings/a/bitrue-20261225-03dd6c7083) |
 | Dec 24, 2026, 08:45 UTC | MEXC | SKYNET | futures | [First in Market: MEXC to List SKYNETUSDT Futures in Innovation Zone on Dec 24, 2026, 09:30 (UTC)](https://www.mexc.com/announcements/article/first-in-market-17827791540524) | [details](https://cryptomarkets.cc/listings/a/mexc-20261224-a1a8bea1b4) |
@@ -36,7 +40,6 @@ What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, 
 | Dec 22, 2026, 12:08 UTC | Bitget | STRATO | spot | [\[Initial listing\] Bitget to list STRATO (STRATO) in the RWA zone](https://www.bitget.com/support/articles/12560603903960) | [details](https://cryptomarkets.cc/listings/a/bitget-20261222-4a01fd7484) |
 | Dec 22, 2026, 11:38 UTC | Gate | STRATO | spot | [Initial Listing: Gate to List for Strato (STRATO) Spot and Convert Trading](https://www.gate.com/announcements/article/103437) | [details](https://cryptomarkets.cc/listings/a/gate-20261222-243d6c0355) |
 | Dec 22, 2026, 08:29 UTC | Gate | STAR | spot | [Gate to List Starpower (STAR) for Spot Trading , Convert Trading and Launch CandyDrop](https://www.gate.com/announcements/article/103432) | [details](https://cryptomarkets.cc/listings/a/gate-20261222-c8a35c9fc6) |
-| Dec 22, 2026, 07:10 UTC | Gate | CLO | spot | [Gate to List Clovis Network (CLO) for Spot Trading , Convert Trading and Launch CandyDrop](https://www.gate.com/announcements/article/103429) | [details](https://cryptomarkets.cc/listings/a/gate-20261222-4ab756238a) |
 
 ## Data
 

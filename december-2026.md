@@ -1,9 +1,13 @@
 # New crypto listings in December 2026
 
-As of Dec 29, 2026, 02:50 UTC, 123 listing notices of December 2026 from 16 exchanges are here, newest first. By exchange: MEXC 23, Bitrue 15, BingX 11, Upbit 10, Bithumb 9, KuCoin 9, Bitget 9, Gate 6, Kraken 6, Bybit 6, BigONE 5, OKX 4.
+As of Dec 29, 2026, 07:52 UTC, 127 listing notices of December 2026 from 16 exchanges are here, newest first. By exchange: MEXC 24, Bitrue 15, Upbit 12, BingX 11, Bithumb 10, KuCoin 9, Bitget 9, Gate 6, Kraken 6, Bybit 6, BigONE 5, OKX 4.
 
 | Announced | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
+| Dec 29, 2026, 06:44 UTC | MEXC | ICNT | spot | [MEXC to List Impossible Cloud Network Token (ICNT) in Assessment Zone](https://www.mexc.com/announcements/article/mexc-to-list-impossible-cloud-network-token-icnt-in-assessment-zone-17827791540599) | [details](https://cryptomarkets.cc/listings/a/mexc-20261229-0749458dd7) |
+| Dec 29, 2026, 05:30 UTC | Bithumb | DIA | spot | [KRW Market Listing: DIA](https://feed.bithumb.com/notice/1656484) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261229-dc5d2196a1) |
+| Dec 29, 2026, 04:52 UTC | Upbit | ICNT | spot | [Market Support for Impossible Cloud Network(ICNT) (KRW Market)](https://upbit.com/service_center/notice?id=6949) | [details](https://cryptomarkets.cc/listings/a/upbit-20261229-251f173e4f) |
+| Dec 29, 2026, 04:52 UTC | Upbit | MAGMA, FRAX | spot | [Market Support for Magma Finance(MAGMA), Frax(FRAX) (BTC, USDT Market)](https://upbit.com/service_center/notice?id=6948) | [details](https://cryptomarkets.cc/listings/a/upbit-20261229-83acf3e994) |
 | Dec 25, 2026, 07:34 UTC | MEXC | GEN | spot | [MEXC to List GenLayer (GEN) in Assessment Zone](https://www.mexc.com/announcements/article/mexc-to-list-genlayer-gen-in-assessment-zone-17827791540548) | [details](https://cryptomarkets.cc/listings/a/mexc-20261225-ea9238383d) |
 | Dec 25, 2026, 03:01 UTC | Bitrue | TORCH, ANUU | futures | [Bitrue Futures Will List 2 New USDT-Based Perpetual Futures Pairs](https://support.bitrue.com/hc/en-001/articles/65766559798425) | [details](https://cryptomarkets.cc/listings/a/bitrue-20261225-03dd6c7083) |
 | Dec 24, 2026, 08:45 UTC | MEXC | SKYNET | futures | [First in Market: MEXC to List SKYNETUSDT Futures in Innovation Zone on Dec 24, 2026, 09:30 (UTC)](https://www.mexc.com/announcements/article/first-in-market-17827791540524) | [details](https://cryptomarkets.cc/listings/a/mexc-20261224-a1a8bea1b4) |
