@@ -1,6 +1,6 @@
 # New crypto listings tracker
 
-Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 29, 2026, 13:40 UTC.
+Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 29, 2026, 19:29 UTC.
 
 **Newest spot listings:** ICNT (MEXC, Dec 29, 2026); DIA (Bithumb, Dec 29, 2026); ICNT (Upbit, Dec 29, 2026); MAGMA, FRAX (Upbit, Dec 29, 2026); GEN (MEXC, Dec 25, 2026); NOT (Bithumb, Dec 24, 2026).
 
