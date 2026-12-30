@@ -1,6 +1,6 @@
 # New crypto listings tracker
 
-Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 30, 2026, 07:46 UTC.
+Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 30, 2026, 13:36 UTC.
 
 **Newest spot listings:** OCN (BingX, Dec 30, 2026); OCN (KuCoin, Dec 30, 2026); ICNT (MEXC, Dec 29, 2026); DIA (Bithumb, Dec 29, 2026); ICNT (Upbit, Dec 29, 2026); MAGMA, FRAX (Upbit, Dec 29, 2026).
 
@@ -18,7 +18,7 @@ Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Byb
 
 What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, and the widely traded coins each still lacks: [upcoming listings](https://cryptomarkets.cc/listings/upcoming).
 
-## Listings of the last 7 days (15)
+## Listings of the last 7 days (12)
 
 | Announced | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
@@ -34,9 +34,6 @@ What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, 
 | Dec 24, 2026, 03:59 UTC | Bitrue | BNC4, ARTY | futures | [Bitrue Futures Will List 2 New USDT-Based Perpetual Futures Pairs](https://support.bitrue.com/hc/en-001/articles/65736006064153) | [details](https://cryptomarkets.cc/listings/a/bitrue-20261224-d82c6fa4e4) |
 | Dec 24, 2026, 02:00 UTC | XT.COM | RICZ | not stated | [XT Announcement on the Launching RICZ (Ricchezza Coin)](https://xtsupport.zendesk.com/hc/en-us/articles/65731684959769) | [details](https://cryptomarkets.cc/listings/a/xt-20261224-f0154db29c) |
 | Dec 24, 2026, 01:37 UTC | Bithumb | NOT | spot | [KRW Market Listing: NOT](https://feed.bithumb.com/notice/1656391) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261224-a64c86bfef) |
-| Dec 23, 2026, 10:32 UTC | MEXC | PYBOBO | futures | [MEXC to List PYBOBO USDT-M Futures on Dec 23, 2026, 11:30 (UTC)](https://www.mexc.com/announcements/article/mexc-to-list-pybobo-usdt-m-futures-on-dec-23-2026-11-17827791540502) | [details](https://cryptomarkets.cc/listings/a/mexc-20261223-e83d9f013c) |
-| Dec 23, 2026, 08:26 UTC | MEXC | DIA | spot | [MEXC to List DIA (DIA) in Assessment Zone](https://www.mexc.com/announcements/article/mexc-to-list-dia-dia-in-assessment-zone-17827791540499) | [details](https://cryptomarkets.cc/listings/a/mexc-20261223-4e30e8ab5f) |
-| Dec 23, 2026, 07:56 UTC | Bithumb | DGAI | spot | [KRW Market Listing: DGAI](https://feed.bithumb.com/notice/1656385) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261223-12ef6af1ae) |
 
 ## Data
 
