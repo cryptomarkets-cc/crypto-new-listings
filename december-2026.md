@@ -1,9 +1,10 @@
 # New crypto listings in December 2026
 
-As of Dec 30, 2026, 13:36 UTC, 129 listing notices of December 2026 from 16 exchanges are here, newest first. By exchange: MEXC 24, Bitrue 15, BingX 12, Upbit 12, KuCoin 10, Bithumb 10, Bitget 9, Gate 6, Kraken 6, Bybit 6, BigONE 5, OKX 4.
+As of Dec 30, 2026, 19:29 UTC, 130 listing notices of December 2026 from 17 exchanges are here, newest first. By exchange: MEXC 24, Bitrue 15, BingX 12, Upbit 12, KuCoin 10, Bithumb 10, Bitget 9, Gate 6, Kraken 6, Bybit 6, BigONE 5, OKX 4.
 
 | Announced | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
+| Dec 30, 2026, 17:38 UTC | Coinbase | TAO | spot | [TAO-USD Markets Open](https://status.exchange.coinbase.com/incidents/1dp8kpbtgshk) | [details](https://cryptomarkets.cc/listings/a/coinbase-20261230-85ce156f6f) |
 | Dec 30, 2026, 06:46 UTC | BingX | OCN | spot | [OceanSky (OCN) Coin Gets Listed on BingX Spot](https://bingx.com/en-us/support/articles/18946316504079) | [details](https://cryptomarkets.cc/listings/a/bingx-20261230-d4e96d1506) |
 | Dec 30, 2026, 05:49 UTC | KuCoin | OCN | spot | [World Premiere: Oceansky (OCN) Listed on KuCoin](https://www.kucoin.com/announcement/en-world-premiere-oceansky-ocn-listed-on-kucoin?lang=en_US) | [details](https://cryptomarkets.cc/listings/a/kucoin-20261230-6b1551d513) |
 | Dec 29, 2026, 06:44 UTC | MEXC | ICNT | spot | [MEXC to List Impossible Cloud Network Token (ICNT) in Assessment Zone](https://www.mexc.com/announcements/article/mexc-to-list-impossible-cloud-network-token-icnt-in-assessment-zone-17827791540599) | [details](https://cryptomarkets.cc/listings/a/mexc-20261229-0749458dd7) |
