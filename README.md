@@ -1,6 +1,6 @@
 # New crypto listings tracker
 
-Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 31, 2026, 07:15 UTC.
+Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 31, 2026, 20:10 UTC.
 
 **Newest spot listings:** USDGO, POPCAT, TURBO (Upbit, Dec 31, 2026); AGE (BingX, Dec 31, 2026); TAO (Coinbase, Dec 30, 2026); OCN (BingX, Dec 30, 2026); OCN (KuCoin, Dec 30, 2026); ICNT (MEXC, Dec 29, 2026).
 
@@ -12,14 +12,12 @@ Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Byb
 
 | Starts | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
-| Dec 31, 2026, 09:00 UTC | BingX | OCN | spot | [OceanSky (OCN) Coin Gets Listed on BingX Spot](https://bingx.com/en-us/support/articles/18946316504079) | [details](https://cryptomarkets.cc/listings/a/bingx-20261230-d4e96d1506) |
-| Dec 31, 2026, 09:00 UTC | KuCoin | OCN | spot | [World Premiere: Oceansky (OCN) Listed on KuCoin](https://www.kucoin.com/announcement/en-world-premiere-oceansky-ocn-listed-on-kucoin?lang=en_US) | [details](https://cryptomarkets.cc/listings/a/kucoin-20261230-6b1551d513) |
 | Jan 7, 2027, 12:00 UTC | BingX | AGE | spot | [My Age (AGE) Coin Gets Listed on BingX Spot](https://bingx.com/en-us/support/articles/18955727513103) | [details](https://cryptomarkets.cc/listings/a/bingx-20261231-2db31680b9) |
 | Jan 15, 2027, 10:00 UTC | XT.COM | EGM | not stated | [XT Announcement on the Launching EGM (IDENT.AI)](https://xtsupport.zendesk.com/hc/en-us/articles/65586904874777) | [details](https://cryptomarkets.cc/listings/a/xt-20261220-5789d85352) |
 
 What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, and the widely traded coins each still lacks: [upcoming listings](https://cryptomarkets.cc/listings/upcoming).
 
-## Listings of the last 7 days (14)
+## Listings of the last 7 days (13)
 
 | Announced | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
@@ -36,7 +34,6 @@ What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, 
 | Dec 29, 2026, 04:52 UTC | Upbit | MAGMA, FRAX | spot | [Market Support for Magma Finance(MAGMA), Frax(FRAX) (BTC, USDT Market)](https://upbit.com/service_center/notice?id=6948) | [details](https://cryptomarkets.cc/listings/a/upbit-20261229-83acf3e994) |
 | Dec 25, 2026, 07:34 UTC | MEXC | GEN | spot | [MEXC to List GenLayer (GEN) in Assessment Zone](https://www.mexc.com/announcements/article/mexc-to-list-genlayer-gen-in-assessment-zone-17827791540548) | [details](https://cryptomarkets.cc/listings/a/mexc-20261225-ea9238383d) |
 | Dec 25, 2026, 03:01 UTC | Bitrue | TORCH, ANUU | futures | [Bitrue Futures Will List 2 New USDT-Based Perpetual Futures Pairs](https://support.bitrue.com/hc/en-001/articles/65766559798425) | [details](https://cryptomarkets.cc/listings/a/bitrue-20261225-03dd6c7083) |
-| Dec 24, 2026, 08:45 UTC | MEXC | SKYNET | futures | [First in Market: MEXC to List SKYNETUSDT Futures in Innovation Zone on Dec 24, 2026, 09:30 (UTC)](https://www.mexc.com/announcements/article/first-in-market-17827791540524) | [details](https://cryptomarkets.cc/listings/a/mexc-20261224-a1a8bea1b4) |
 
 ## Data
 

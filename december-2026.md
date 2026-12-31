@@ -1,6 +1,6 @@
 # New crypto listings in December 2026
 
-As of Dec 31, 2026, 07:15 UTC, 134 listing notices of December 2026 from 17 exchanges are here, newest first. By exchange: MEXC 26, Bitrue 15, Upbit 13, BingX 13, KuCoin 10, Bithumb 10, Bitget 9, Gate 6, Kraken 6, Bybit 6, BigONE 5, OKX 4.
+As of Dec 31, 2026, 20:10 UTC, 134 listing notices of December 2026 from 17 exchanges are here, newest first. By exchange: MEXC 26, Bitrue 15, Upbit 13, BingX 13, KuCoin 10, Bithumb 10, Bitget 9, Gate 6, Kraken 6, Bybit 6, BigONE 5, OKX 4.
 
 | Announced | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
