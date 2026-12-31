@@ -1,9 +1,13 @@
 # New crypto listings in December 2026
 
-As of Dec 30, 2026, 19:29 UTC, 130 listing notices of December 2026 from 17 exchanges are here, newest first. By exchange: MEXC 24, Bitrue 15, BingX 12, Upbit 12, KuCoin 10, Bithumb 10, Bitget 9, Gate 6, Kraken 6, Bybit 6, BigONE 5, OKX 4.
+As of Dec 31, 2026, 07:15 UTC, 134 listing notices of December 2026 from 17 exchanges are here, newest first. By exchange: MEXC 26, Bitrue 15, Upbit 13, BingX 13, KuCoin 10, Bithumb 10, Bitget 9, Gate 6, Kraken 6, Bybit 6, BigONE 5, OKX 4.
 
 | Announced | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
+| Dec 31, 2026, 04:27 UTC | Upbit | USDGO, POPCAT, TURBO | spot | [Market Support for USDGO(USDGO), Popcat(POPCAT), Turbo(TURBO)](https://upbit.com/service_center/notice?id=6957) | [details](https://cryptomarkets.cc/listings/a/upbit-20261231-55e1af948d) |
+| Dec 31, 2026, 04:15 UTC | MEXC | QUOTRON | futures | [First in Market: MEXC to List QUOTRONUSDT Futures in Innovation Zone on Dec 31, 2026, 04:40 (UTC)](https://www.mexc.com/announcements/article/first-in-market-17827791540648) | [details](https://cryptomarkets.cc/listings/a/mexc-20261231-be9b84fb30) |
+| Dec 31, 2026, 04:14 UTC | MEXC | HKT | futures | [First in Market: MEXC to List HKTUSDT Futures in Innovation Zone on Dec 31, 2026, 04:40 (UTC)](https://www.mexc.com/announcements/article/first-in-market-17827791540646) | [details](https://cryptomarkets.cc/listings/a/mexc-20261231-d8b3dc7c05) |
+| Dec 31, 2026, 04:10 UTC | BingX | AGE | spot | [My Age (AGE) Coin Gets Listed on BingX Spot](https://bingx.com/en-us/support/articles/18955727513103) | [details](https://cryptomarkets.cc/listings/a/bingx-20261231-2db31680b9) |
 | Dec 30, 2026, 17:38 UTC | Coinbase | TAO | spot | [TAO-USD Markets Open](https://status.exchange.coinbase.com/incidents/1dp8kpbtgshk) | [details](https://cryptomarkets.cc/listings/a/coinbase-20261230-85ce156f6f) |
 | Dec 30, 2026, 06:46 UTC | BingX | OCN | spot | [OceanSky (OCN) Coin Gets Listed on BingX Spot](https://bingx.com/en-us/support/articles/18946316504079) | [details](https://cryptomarkets.cc/listings/a/bingx-20261230-d4e96d1506) |
 | Dec 30, 2026, 05:49 UTC | KuCoin | OCN | spot | [World Premiere: Oceansky (OCN) Listed on KuCoin](https://www.kucoin.com/announcement/en-world-premiere-oceansky-ocn-listed-on-kucoin?lang=en_US) | [details](https://cryptomarkets.cc/listings/a/kucoin-20261230-6b1551d513) |
