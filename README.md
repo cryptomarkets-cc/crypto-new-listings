@@ -1,6 +1,6 @@
 # New crypto listings tracker
 
-Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Dec 31, 2026, 20:10 UTC.
+Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Jan 1, 2027, 07:35 UTC.
 
 **Newest spot listings:** USDGO, POPCAT, TURBO (Upbit, Dec 31, 2026); AGE (BingX, Dec 31, 2026); TAO (Coinbase, Dec 30, 2026); OCN (BingX, Dec 30, 2026); OCN (KuCoin, Dec 30, 2026); ICNT (MEXC, Dec 29, 2026).
 
@@ -17,7 +17,7 @@ Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Byb
 
 What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, and the widely traded coins each still lacks: [upcoming listings](https://cryptomarkets.cc/listings/upcoming).
 
-## Listings of the last 7 days (13)
+## Listings of the last 7 days (11)
 
 | Announced | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
@@ -32,8 +32,6 @@ What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, 
 | Dec 29, 2026, 05:30 UTC | Bithumb | DIA | spot | [KRW Market Listing: DIA](https://feed.bithumb.com/notice/1656484) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261229-dc5d2196a1) |
 | Dec 29, 2026, 04:52 UTC | Upbit | ICNT | spot | [Market Support for Impossible Cloud Network(ICNT) (KRW Market)](https://upbit.com/service_center/notice?id=6949) | [details](https://cryptomarkets.cc/listings/a/upbit-20261229-251f173e4f) |
 | Dec 29, 2026, 04:52 UTC | Upbit | MAGMA, FRAX | spot | [Market Support for Magma Finance(MAGMA), Frax(FRAX) (BTC, USDT Market)](https://upbit.com/service_center/notice?id=6948) | [details](https://cryptomarkets.cc/listings/a/upbit-20261229-83acf3e994) |
-| Dec 25, 2026, 07:34 UTC | MEXC | GEN | spot | [MEXC to List GenLayer (GEN) in Assessment Zone](https://www.mexc.com/announcements/article/mexc-to-list-genlayer-gen-in-assessment-zone-17827791540548) | [details](https://cryptomarkets.cc/listings/a/mexc-20261225-ea9238383d) |
-| Dec 25, 2026, 03:01 UTC | Bitrue | TORCH, ANUU | futures | [Bitrue Futures Will List 2 New USDT-Based Perpetual Futures Pairs](https://support.bitrue.com/hc/en-001/articles/65766559798425) | [details](https://cryptomarkets.cc/listings/a/bitrue-20261225-03dd6c7083) |
 
 ## Data
 
