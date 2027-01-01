@@ -1,6 +1,6 @@
 # New crypto listings tracker
 
-Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Jan 1, 2027, 07:35 UTC.
+Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Jan 1, 2027, 20:26 UTC.
 
 **Newest spot listings:** USDGO, POPCAT, TURBO (Upbit, Dec 31, 2026); AGE (BingX, Dec 31, 2026); TAO (Coinbase, Dec 30, 2026); OCN (BingX, Dec 30, 2026); OCN (KuCoin, Dec 30, 2026); ICNT (MEXC, Dec 29, 2026).
 
