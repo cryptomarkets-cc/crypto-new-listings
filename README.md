@@ -1,8 +1,8 @@
 # New crypto listings tracker
 
-Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Jan 1, 2027, 20:26 UTC.
+Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Bybit, Bithumb, KuCoin, Gate, MEXC, Kraken and more. Free, rebuilt four times a day from the exchanges' own notices. Updated Jan 2, 2027, 07:01 UTC.
 
-**Newest spot listings:** USDGO, POPCAT, TURBO (Upbit, Dec 31, 2026); AGE (BingX, Dec 31, 2026); TAO (Coinbase, Dec 30, 2026); OCN (BingX, Dec 30, 2026); OCN (KuCoin, Dec 30, 2026); ICNT (MEXC, Dec 29, 2026).
+**Newest spot listings:** USDGO, POPCAT, TURBO (Upbit, Dec 31, 2026); AGE (BingX, Dec 31, 2026); TAO (Coinbase, Dec 30, 2026); OCN (BingX, Dec 30, 2026); OCN (KuCoin, Dec 30, 2026); OCN (KuCoin, Dec 30, 2026).
 
 **Want to know at once?** [Free alerts](https://cryptomarkets.cc/alerts) by e-mail or in the browser, no account needed; or [listing-alerts](https://github.com/cryptomarkets-cc/listing-alerts), a free open-source tool that posts them to your own Telegram, Discord or Slack.
 
@@ -17,7 +17,7 @@ Which coins crypto exchanges are listing now: Binance, Upbit, Coinbase, OKX, Byb
 
 What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, and the widely traded coins each still lacks: [upcoming listings](https://cryptomarkets.cc/listings/upcoming).
 
-## Listings of the last 7 days (11)
+## Listings of the last 7 days (12)
 
 | Announced | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
@@ -28,6 +28,7 @@ What Binance, Upbit, Coinbase and five more have announced or put on a roadmap, 
 | Dec 30, 2026, 17:38 UTC | Coinbase | TAO | spot | [TAO-USD Markets Open](https://status.exchange.coinbase.com/incidents/1dp8kpbtgshk) | [details](https://cryptomarkets.cc/listings/a/coinbase-20261230-85ce156f6f) |
 | Dec 30, 2026, 06:46 UTC | BingX | OCN | spot | [OceanSky (OCN) Coin Gets Listed on BingX Spot](https://bingx.com/en-us/support/articles/18946316504079) | [details](https://cryptomarkets.cc/listings/a/bingx-20261230-d4e96d1506) |
 | Dec 30, 2026, 05:49 UTC | KuCoin | OCN | spot | [World Premiere: Oceansky (OCN) Listed on KuCoin](https://www.kucoin.com/announcement/en-world-premiere-oceansky-ocn-listed-on-kucoin?lang=en_US) | [details](https://cryptomarkets.cc/listings/a/kucoin-20261230-6b1551d513) |
+| Dec 30, 2026, 05:49 UTC | KuCoin | OCN | spot | [World Premiere: Oceansky (OCN) Listed on KuCoin](https://www.kucoin.cloud/announcement/en-world-premiere-oceansky-ocn-listed-on-kucoin?lang=en_US) | [details](https://cryptomarkets.cc/listings/a/kucoin-20261230-9db76c62bd) |
 | Dec 29, 2026, 06:44 UTC | MEXC | ICNT | spot | [MEXC to List Impossible Cloud Network Token (ICNT) in Assessment Zone](https://www.mexc.com/announcements/article/mexc-to-list-impossible-cloud-network-token-icnt-in-assessment-zone-17827791540599) | [details](https://cryptomarkets.cc/listings/a/mexc-20261229-0749458dd7) |
 | Dec 29, 2026, 05:30 UTC | Bithumb | DIA | spot | [KRW Market Listing: DIA](https://feed.bithumb.com/notice/1656484) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261229-dc5d2196a1) |
 | Dec 29, 2026, 04:52 UTC | Upbit | ICNT | spot | [Market Support for Impossible Cloud Network(ICNT) (KRW Market)](https://upbit.com/service_center/notice?id=6949) | [details](https://cryptomarkets.cc/listings/a/upbit-20261229-251f173e4f) |

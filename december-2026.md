@@ -1,6 +1,6 @@
 # New crypto listings in December 2026
 
-As of Jan 1, 2027, 20:26 UTC, 134 listing notices of December 2026 from 17 exchanges are here, newest first. By exchange: MEXC 26, Bitrue 15, Upbit 13, BingX 13, KuCoin 10, Bithumb 10, Bitget 9, Gate 6, Kraken 6, Bybit 6, BigONE 5, OKX 4.
+As of Jan 2, 2027, 07:01 UTC, 135 listing notices of December 2026 from 17 exchanges are here, newest first. By exchange: MEXC 26, Bitrue 15, Upbit 13, BingX 13, KuCoin 11, Bithumb 10, Bitget 9, Gate 6, Kraken 6, Bybit 6, BigONE 5, OKX 4.
 
 | Announced | Exchange | Coins | Market | Exchange's notice | More |
 |---|---|---|---|---|---|
@@ -11,6 +11,7 @@ As of Jan 1, 2027, 20:26 UTC, 134 listing notices of December 2026 from 17 excha
 | Dec 30, 2026, 17:38 UTC | Coinbase | TAO | spot | [TAO-USD Markets Open](https://status.exchange.coinbase.com/incidents/1dp8kpbtgshk) | [details](https://cryptomarkets.cc/listings/a/coinbase-20261230-85ce156f6f) |
 | Dec 30, 2026, 06:46 UTC | BingX | OCN | spot | [OceanSky (OCN) Coin Gets Listed on BingX Spot](https://bingx.com/en-us/support/articles/18946316504079) | [details](https://cryptomarkets.cc/listings/a/bingx-20261230-d4e96d1506) |
 | Dec 30, 2026, 05:49 UTC | KuCoin | OCN | spot | [World Premiere: Oceansky (OCN) Listed on KuCoin](https://www.kucoin.com/announcement/en-world-premiere-oceansky-ocn-listed-on-kucoin?lang=en_US) | [details](https://cryptomarkets.cc/listings/a/kucoin-20261230-6b1551d513) |
+| Dec 30, 2026, 05:49 UTC | KuCoin | OCN | spot | [World Premiere: Oceansky (OCN) Listed on KuCoin](https://www.kucoin.cloud/announcement/en-world-premiere-oceansky-ocn-listed-on-kucoin?lang=en_US) | [details](https://cryptomarkets.cc/listings/a/kucoin-20261230-9db76c62bd) |
 | Dec 29, 2026, 06:44 UTC | MEXC | ICNT | spot | [MEXC to List Impossible Cloud Network Token (ICNT) in Assessment Zone](https://www.mexc.com/announcements/article/mexc-to-list-impossible-cloud-network-token-icnt-in-assessment-zone-17827791540599) | [details](https://cryptomarkets.cc/listings/a/mexc-20261229-0749458dd7) |
 | Dec 29, 2026, 05:30 UTC | Bithumb | DIA | spot | [KRW Market Listing: DIA](https://feed.bithumb.com/notice/1656484) | [details](https://cryptomarkets.cc/listings/a/bithumb-20261229-dc5d2196a1) |
 | Dec 29, 2026, 04:52 UTC | Upbit | ICNT | spot | [Market Support for Impossible Cloud Network(ICNT) (KRW Market)](https://upbit.com/service_center/notice?id=6949) | [details](https://cryptomarkets.cc/listings/a/upbit-20261229-251f173e4f) |
